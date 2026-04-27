@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+.claude/
+
+# build
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# env & secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.p12
+*.key
+
+# local / hand-written API config (keep keys out of git)
+01-LLM/config.js
+**/config.local.js
+**/secrets.json
+**/credentials.json
+
+# logs & cache
+*.log
+npm-debug.log*
+.pnpm-debug.log*
+.cache/
+.turbo/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/

@@ -1,0 +1,16 @@
+{
+  "name": "01-llm",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "01-agent-llm.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "openai": "^6.31.0"
+  }
+}

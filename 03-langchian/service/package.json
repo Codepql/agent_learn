@@ -1,0 +1,21 @@
+{
+  "name": "plan-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@koa/cors": "^5.0.0",
+    "@koa/router": "^13.0.1",
+    "dotenv": "^16.4.5",
+    "formidable": "^3.5.4",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mammoth": "^1.12.0",
+    "openai": "^4.73.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
